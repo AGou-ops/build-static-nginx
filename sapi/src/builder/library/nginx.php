@@ -20,7 +20,7 @@ return function (Preprocessor $p) {
         $cflags .= ' -static -fPIE ';
         $ldflags .= ' -static  '; //-static-pie
     }
-    $tag = '1.31.3';
+    $tag = '1.31.10';
     $p->addLibrary(
         (new Library('nginx'))
             ->withHomePage('https://nginx.org/')
